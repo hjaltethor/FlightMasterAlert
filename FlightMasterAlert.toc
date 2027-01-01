@@ -9,5 +9,6 @@
 ## SavedVariablesPerCharacter: FlightMasterAlertCharDB
 ## X-Website: https://github.com/hjaltethor/FlightMasterAlert
 ## X-License: MIT
+## X-Curse-Project-ID: 1927131
 
 FlightMasterAlert.lua
