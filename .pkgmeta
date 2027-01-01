@@ -1,0 +1,4 @@
+package-as: FlightMasterAlert
+
+ignore:
+  - README.md

@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: Flight Master Alert
+## Notes: Reminds you to learn new flight paths when you get close to a flight master. /fma for options.
+## Author: hjaltethor
+## Version: @project-version@
+## Category: Map
+## IconTexture: Interface\Icons\Ability_Mount_Wyvern_01
+## SavedVariables: FlightMasterAlertDB
+## SavedVariablesPerCharacter: FlightMasterAlertCharDB
+## X-Website: https://github.com/hjaltethor/FlightMasterAlert
+## X-License: MIT
+
+FlightMasterAlert.lua
